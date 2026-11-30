@@ -1,0 +1,6 @@
+# raw weights, firmware builds and local tooling stay out of git
+weights/
+build/
+.pio/
+*.bin
+sdkconfig
